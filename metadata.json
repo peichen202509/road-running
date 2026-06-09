@@ -1,0 +1,6 @@
+{
+  "name": "智慧步數健走紀錄小工具",
+  "description": "搭配 Gemini 2.5/3.5-flash 精準影像辨識提取穿戴式裝置及手機步數與日期，結合彩虹打卡牆、趨勢分析與數據備份之全功能健步紀錄管家。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
